@@ -1,0 +1,15 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hide session timestamps">
+  <rect x="4" y="4" width="28" height="28" rx="8" fill="url(#hideTimeBlue)" />
+  <g stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="18" cy="18" r="7.2" />
+    <path d="M18 13.7V18L21 19.8" />
+  </g>
+  <path d="M9.8 26.2 26.2 9.8" stroke="#324DE2" stroke-width="5.4" stroke-linecap="round" />
+  <path d="M9.8 26.2 26.2 9.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="hideTimeBlue" x1="18" y1="4" x2="18" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69B9FF" />
+      <stop offset="1" stop-color="#324DE2" />
+    </linearGradient>
+  </defs>
+</svg>

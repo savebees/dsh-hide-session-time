@@ -1,0 +1,4 @@
+# One dual-face row: a no-op Host half and a Client half that adds a stylesheet.
+- insert:
+    - id: hide-session-time
+      name: 'dsh-hide-session-time'

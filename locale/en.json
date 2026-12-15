@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hide session timestamps",
+    "description": "Hides the relative timestamps at the end of sidebar session rows, leaving titles, pending-status labels, and pin markers in place. Turn the plugin off to show the times again."
+  }
+}

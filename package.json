@@ -1,0 +1,53 @@
+{
+  "name": "dsh-hide-session-time",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hide relative timestamps at the end of DeepSeek Harness sidebar session rows.",
+  "license": "MIT",
+  "author": "Zhixian He <savebeees@gmail.com> (https://github.com/savebees)",
+  "homepage": "https://github.com/savebees/dsh-hide-session-time#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/savebees/dsh-hide-session-time.git"
+  },
+  "bugs": {
+    "url": "https://github.com/savebees/dsh-hide-session-time/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "timestamps",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
