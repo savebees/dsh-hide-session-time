@@ -29,7 +29,7 @@ The `version` in `package.json` has no `v` prefix; Git tags use one.
    ```
 
 5. Push the commit and tag.
-6. Optionally, publish the package to npm from that clean, tagged commit:
+6. Publish the package to npm from that clean, tagged commit:
 
    ```sh
    pnpm publish --access public

@@ -15,6 +15,7 @@ follows [Semantic Versioning](https://semver.org/).
 - Plugin metadata in English and Simplified Chinese, plus an icon.
 - Installation, usage, selector, and versioning documentation.
 - MIT license and npm/GitHub package metadata.
+- Published on npm as `dsh-hide-session-time`.
 
 ### Verified
 

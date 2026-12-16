@@ -16,11 +16,15 @@ A tiny DeepSeek Harness plugin that hides the relative time at the end of each s
 
 Tested with DeepSeek Harness **0.3.0-rc.2**.
 
-Open **Plugins** → **Add plugin** and enter this repository's URL:
+Open **Plugins** → **Add plugin** and enter:
 
-`https://github.com/savebees/dsh-hide-session-time`
+`dsh-hide-session-time`
 
 Then enable **Hide session timestamps** under installed plugins. After installation, the plugin applies to all workspaces.
+
+## Update
+
+After a new version is published, click **Refresh** on the **Plugins** page, then **Update** when it appears. No uninstall or reinstall is needed.
 
 ## How it works
 
@@ -34,7 +38,7 @@ Then enable **Hide session timestamps** under installed plugins. After installat
 
 Only the relative-time label has the generated `_timestamp` class. Pending-status labels share the same box but not that class, so they stay visible.
 
-The selector relies on the sidebar's `data-row-key` attribute and the generated `_timestamp` class suffix. This plugin is maintained to keep up with DeepSeek Harness UI changes. To update, remove the old version from **Plugins** and reinstall it using the steps above.
+The selector relies on the sidebar's `data-row-key` attribute and the generated `_timestamp` class suffix. This plugin is maintained to keep up with DeepSeek Harness UI changes.
 
 ## Versioning
 
